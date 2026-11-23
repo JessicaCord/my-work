@@ -174,8 +174,8 @@ hr {
 }
 
 /* ________________________________________ */
-/* MOBILE */
-@media (max-width: 550px) {
+/* MOBILE - Default styles */
+@media (min-width: 375px) {
     .secs {
         padding: 0.5rem;
         margin: 0.5rem;
@@ -188,10 +188,6 @@ hr {
 
     .links-list li {
         flex: 0 0 calc((100% - 10px) / 2);
-    }
-
-    .assignments-list li {
-        flex: 0 0 100%;
     }
 
     nav ul {
@@ -210,7 +206,7 @@ hr {
 
 /* ________________________________________ */
 /* TABLET */
-@media (min-width: 551px) {
+@media (min-width: 750px) {
     .secs {
         padding: 1rem;
         width: calc(100% - 4rem);
@@ -219,7 +215,7 @@ hr {
 
 /* ________________________________________ */
 /* DESKTOP */
-@media (min-width: 701px) {
+@media (min-width: 900px) {
     .secs {
         padding: 2rem;
         font-size: 1.2rem;
