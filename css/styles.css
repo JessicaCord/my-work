@@ -24,7 +24,7 @@ html {
 
 body {
     font-family: "Libertinus Sans", sans-serif;
-    background-color: var(--white);
+    background-color: var(--black);
     margin: 0;
 }
 
@@ -32,21 +32,21 @@ h1 {
     color: var(--hotpink);
     font-size: 3rem;
     font-style: italic;
-    text-shadow: green 0 -4px;
+    text-shadow: var(--yellow) 0 -4px;
 }
 
 h2 {
-    color: var(--violet);
+    color: var(--royalblue);
     font-size: 1.3rem;
 }
 
 h3 {
-    color: var(--black);
+    color: var(--white);
     font-size: 1.3rem;
 }
 
 p {
-    color: var(--black);
+    color: var(--white);
     font-size: 1.1rem;
 }
 
@@ -67,8 +67,8 @@ a:hover {
 
 .button {
     border: 2px solid var(--black);
-    background-color: var(--yellow);
-    color: var(--black);     
+    background-color: var(--violet);
+    color: var(--white);   
     text-decoration: none;
     border-radius: 10px;
     display: block;
@@ -111,15 +111,15 @@ nav ul {
 
 .secs {
   max-width: 800px;
-  border: 3px solid var(--royalblue);
+  border: 3px solid var(--yellow);
   padding: 1rem;
   margin: 2rem auto;
   border-radius: 1.5rem;
-  background-color: #F3F1EB;
+  background-color: var(--black);
 }
 
 .secs ul {
-    color: var(--black);
+    color: var(--white);
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
@@ -128,7 +128,7 @@ nav ul {
 }
 
 .secs li {
-    background-color: #F4ECDC;
+    background-color: var(--black);
     padding: 12px 10px;
     text-align: center;
     border-radius: 8px;
@@ -137,21 +137,21 @@ nav ul {
 }
 
 .secs li a {
-    color: var(--black);
+    color: var(--white);
     text-decoration: none;
 }
 
 .secs li:hover {
-    background-color: var(--orange);
+    background-color: var(--black);
 }
 
 .skills-list li {
     flex: 0 0 calc((100% - 10px) / 2);
-    background-color: #F4ECDC;
+    background-color: var(--black);
     border: 2.5px solid var(--hotpink);
     border-radius: 12px;
     padding: 14px;
-    color: var(--black);
+    color: var(--white);
 }
 
 .assignments-list li {
@@ -169,7 +169,7 @@ footer p {
 
 hr {
   border: 0;
-  border-top: 2px solid var(--neongreen);
+  border-top: 3px solid var(--yellow);
   margin-bottom: 2rem;
 }
 
@@ -198,7 +198,7 @@ hr {
     text-decoration: none;
     color: grey;
     font-size: 14px;
-    border: 2.5px solid red;
+    border: 2.5px solid var(--neongreen);
     border-radius: 10px;
     padding: 3px 8px;
    }
