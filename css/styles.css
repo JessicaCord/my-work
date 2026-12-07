@@ -60,9 +60,9 @@ p {
     color: #F3161E;
 } */
 
-
 a:hover {
-    color: #1181c8;
+    background-color: var(--white);
+    color: var(--royalblue);
 }
 
 .button {
@@ -196,9 +196,9 @@ hr {
 
     nav a {
     text-decoration: none;
-    color: grey;
+    color: var(--neongreen);
     font-size: 14px;
-    border: 2.5px solid var(--neongreen);
+    border: 2.5px solid var(--hotpink);
     border-radius: 10px;
     padding: 3px 8px;
    }
