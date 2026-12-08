@@ -60,9 +60,9 @@ p {
     color: #F3161E;
 } */
 
-a:hover {
+.secs li a:hover {
     background-color: var(--white);
-    color: var(--royalblue);
+    color: var(--violet);
 }
 
 .button {
@@ -141,9 +141,10 @@ nav ul {
     text-decoration: none;
 }
 
-.secs li:hover {
+/* .secs li:hover {
     background-color: var(--black);
-}
+    color: var(--violet);
+} */
 
 .skills-list li {
     flex: 0 0 calc((100% - 10px) / 2);
@@ -172,6 +173,26 @@ hr {
   border-top: 3px solid var(--yellow);
   margin-bottom: 2rem;
 }
+ 
+select {
+    background-color: var(--black);
+    color: var(--white);
+    border: none;
+    font-family: inherit;
+    font-size: 1.2rem;
+    width: 100%;
+    padding: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+
+option {
+    background-color: var(--black);
+    color: var(--white);
+    font-size: 1.2rem;
+    text-align: center;
+}
+
 
 /* ________________________________________ */
 /* MOBILE - Default styles */
