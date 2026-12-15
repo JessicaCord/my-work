@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title> My Portfolio </title>
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/custom.js" defer></script>
 </head>
@@ -45,13 +45,14 @@
             <div class="courses">
 
                 <h3> Courses </h3>
-                <p> Select a module to view. </p>
+                <p> Select a course to view its modules. </p>
+
                 <ul class="skills-list">
 
                     <li>
                         <select id="tcf" name="education">
                             <option value=""> Tech Career Foundations </option>
-                            <option value="intoAC"> Intro to AC </option>
+                            <option value="introAC"> Intro to AC </option>
                             <option value="strategies"> TCF Success Strategies </option>
                             <option value="workspace"> Google Workspace </option>
                             <option value="workshops"> Career Workshops </option>
@@ -91,98 +92,285 @@
                             <option value="develop"> Software development with AI agents </option>
                         </select>
                     </li>
+
                 </ul>
             </div>
 
             <br>
 
-            <h3> Languages </h3>
-            <ul class="skills-list">
-                <li> HTML5 </li>
-                <li> CSS3 </li>
-                <li> JavaScript </li>
-            </ul>
+            <section>
 
-            <br>
+                <div class="courses">
 
-            <h3> Development Tools & Platforms </h3>
-            <ul class="skills-list">
-                <li> <a href="https://codepen.io/JessicaC-the-looper" target="_blank" rel="noopener noreferrer"> CodePen
-                    </a> </li>
-                <li> <a href="https://github.com/JessicaCord" target="_blank" rel="noopener noreferrer"> GitHub </a>
-                </li>
-                <li> Visual Studio Code </li>
-            </ul>
+                    <h3> Languages </h3>
+                    <p> Select a language to view its lessons. </p>
+
+                    <ul class="skills-list">
+
+                        <li>
+                            <select id="HTML5" name="languages">
+                                <option value=""> HTML </option>
+                                <option value="whatIsHtml"> What is HTML? </option>
+
+                                <optgroup label="Reference">
+                                    <option value="htmlElements"> Elements </option>
+                                    <option value="htmlTags"> Tags </option>
+                                    <option value="htmlAttributes"> Attributes </option>
+                                    <option value="htmlSyntax"> Syntax </option>
+                                </optgroup>
+
+                                <option value="htmlIntro"> Intro to HTML </option>
+                                <option value="htmlSemantics"> Semantics/Functionality and Accessibility </option>
+                                <option value="htmlAltText"> Alt text </option>
+                            </select>
+                        </li>
+
+                        <li>
+                            <select id="CSS3" name="languages">
+                                <option value=""> CSS </option>
+                                <option value="introToCSS"> Intro </option>
+                                <option value="cssSelectors"> Selectors </option>
+                                <option value="cssProperties"> Properties </option>
+                                <option value="cssDeclaration"> Declaration </option>
+                                <option value="colors"> Colors </option>
+                                <option value="googleFonts"> Google Fonts </option>
+                                <option value="cssBoxModel"> Box Model </option>
+                                <option value="cssDivs"> Divs </option>
+                                <option value="cssClasses"> Classes </option>
+                                <option value="inlineBlock"> Inline vs Block, Width </option>
+                                <option value="parentChildRelation"> Parent Child Relation in HTML </option>
+                                <option value="blockInlineElements"> Block & Inline Elements </option>
+                                <option value="verticalNavBars"> Vertical Nav Bars </option>
+                                <option value="stylingButtons"> Styling Buttons </option>
+                                <option value="containersCentering"> Containers & Centering </option>
+                                <option value="flexbox"> Flexbox </option>
+                                <option value="grid"> Grid Annotation </option>
+                                <option value="navbars"> Navbars </option>
+                                <option value="footers"> Footers </option>
+                                <option value="linkingWithinWebpage"> Linking within webpage </option>
+                                <option value="responsiveHorizontalNavBar"> Responsive Horizontal Nav Bar </option>
+                                <option value="cssVariables"> Variables </option>
+                            </select>
+                        </li>
+
+                        <li>
+                            <select id="js" name="languages">
+                                <option value=""> JavaScript </option>
+                                <option value="introToJS"> Intro </option>
+                                <option value="staticDynamicContent"> Static + Dynamic Content </option>
+                                <option value="consoleLog"> Console.log </option>
+                                <option value="jsVariables"> Variables </option>
+                                <option value="dataTypes"> Data Types </option>
+                                <option value="reassigningVariables"> Re-assigning Variables </option>
+                                <option value="templateLiterals"> Template Literals </option>
+                                <option value="addingStringsTogether"> Adding Strings Together </option>
+                                <option value="jsSelectors"> Selectors </option>
+                                <option value="savingElementsIntoVariables"> Saving HTML Elements into JS Variables
+                                </option>
+                                <option value="querySelectors"> Query Selectors </option>
+                                <option value="introToDom"> Intro to DOM </option>
+                                <option value="domManipulation"> DOM Manipulation </option>
+                                <option value="domMethodsProperties"> DOM Methods and Properties </option>
+                                <option value="eventListeners"> Functions & EventListeners </option>
+                                <option value="functionsMethods"> Functions & Methods </option>
+                                <option value="forms"> Forms </option>
+                            </select>
+                        </li>
+
+                    </ul>
+                </div>
+
+                <br>
+
+                <h3> Security Tools </h3>
+                <ul class="skills-list">
+                    <li> Bitwarden </li>
+                </ul>
+
+                <br>
+
+                <h3> Productivity & Collaboration Platforms </h3>
+                <ul class="skills-list">
+
+                    <li> Zoom </li>
+
+                    <li> <a href="https://app.notion.com/p/Jessica-s-Dashboard-ff4a7537fba58354826a81cf70f92b4c"
+                            target="_blank" rel="noopener noreferrer"> Notion </a> </li>
+
+                    <li> Slack </li>
+
+                    <li>
+                        <select id="googleWorkspace" name="platforms">
+                            <option value=""> Google Workspace </option>
+                            <option value="gmail"> Gmail </option>
+                            <option value="calendar"> Google Calendar </option>
+                            <option value="docs"> Google Docs </option>
+                            <option value="drive"> Google Drive </option>
+                            <option value="sheets"> Google Sheets </option>
+                            <option value="contacts"> Google Contacts </option>
+                        </select>
+                    </li>
+
+
+                </ul>
+
+                <br>
+
+                <h3> Learning Platforms </h3>
+                <ul class="skills-list">
+                    <li> <a href="https://anniecannons.udemy.com/organization/home/" target="_blank"
+                            rel="noopener noreferrer"> Udemy </a> </li>
+                    <li> <a href="https://www.codecademy.com/profiles/JessicaC." target="_blank"
+                            rel="noopener noreferrer"> CodeCademy </a> </li>
+                    <li> <a href="https://app.pluralsight.com/profile/jessica-cordova-6d" target="_blank"
+                            rel="noopener noreferrer"> PluralSight </a>
+                    </li>
+                    <li> <a href="https://master.dev/courses/" target="_blank" rel="noopener noreferrer"> Master.dev
+                        </a> </li>
+                    <li> <a href="https://agilefingers.com/programming-lessons" target="_blank"
+                            rel="noopener noreferrer"> AgileFingers </a> </li>
+                    <li> <a href="https://academy.claude.com/courses/ai-fluency-framework-foundations" target="_blank"
+                            rel="noopener noreferrer"> Anthropic </a> </li>
+                    <li> <a href="https://developer.mozilla.org/en-US/" target="_blank" rel="noopener noreferrer"> MDN
+                        </a> </li>
+                    <li> <a href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer"> W3Schools </a>
+                    </li>
+                    <li> <a href="https://www.freecodecamp.org/catalog" target="_blank" rel="noopener noreferrer">
+                            freeCodeCamp </a> </li>
+                    <li> <a href="https://www.youtube.com/@w3schools/courses" target="_blank" rel="noopener noreferrer">
+                            YouTube </a> </li>
+                </ul>
+
+                <br>
+
+                <h3> Design Platforms </h3>
+                <ul class="skills-list">
+                    <li> <a href="https://www.canva.com/projects/recents" target="_blank" rel="noopener noreferrer">
+                            Canva </a> </li>
+                    <li> <a href="https://www.figma.com/design/3tCiULejMnqlwHf1QBgoqJ/Untitled?node-id=0-1&p=f&t=T7YtP77XTERGMdzw-0"
+                            target="_blank" rel="noopener noreferrer"> Figma </a> </li>
+                </ul>
+
+                <br>
+
+                <h3> Developer Platforms </h3>
+                <ul class="skills-list">
+                    <li> <a href="https://codepen.io/JessicaC-the-looper" target="_blank" rel="noopener noreferrer">
+                            CodePen </a> </li>
+                    <li> <a href="https://www.frontendmentor.io/profile/JessicaCord" target="_blank"
+                            rel="noopener noreferrer"> Frontend Mentor </a> </li>
+                    <li> <a href="https://github.com/JessicaCord" target="_blank" rel="noopener noreferrer"> GitHub </a>
+                    </li>
+                </ul>
+
+                <br>
+
+                <h3> Developer Tools </h3>
+                <ul class="skills-list">
+                    <li> ChatGPT </li>
+                    <li> Claude </li>
+                    <li> Chrome DevTools </li>
+                    <li> Visual Studio Code </li>
+                </ul>
+
+            </section>
+
         </section>
 
 
         <section class="secs">
+
             <h2 id="assignments"> Assignments </h2>
             <p> Select an assignment to view. </p>
 
-            <br>
-
             <div class="assignment">
+
                 <ul class="assignments-list">
 
                     <li>
                         <details class="dropdown">
                             <summary> Tech Career Foundations </summary>
+
                             <ul>
                                 <li> <a href=" " target="_blank" rel="noopener noreferrer"> </a> </li>
-
                             </ul>
+
                         </details>
                     </li>
-
-
 
                     <li>
                         <details class="dropdown">
                             <summary> Intro to Programming </summary>
+
                             <ul>
                                 <li> <a href="https://jessicacord.github.io/cannons-coffee-vertical-navbar-with-button/"
                                         target="_blank" rel="noopener noreferrer"> Cannons Coffee vertical navbar with
-                                        button </a> </li>
+                                        button</a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/intro-to-flexbox-assignment-sunny-side-bakery/"
                                         target="_blank" rel="noopener noreferrer"> Sunny Side Bakery </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/wag-and-whisker-website/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Wag & Whisker Grooming </a> </li>
+                                        rel="noopener noreferrer"> Wag & Whisker Grooming </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/responsive-tweaks-with-flexbox-jupiter-moons/"
-                                        target="_blank" rel="noopener noreferrer"> Galilean Moons of Jupiter</a> </li>
+                                        target="_blank" rel="noopener noreferrer"> Galilean Moons of Jupiter </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/your-responsive-pom/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Personal Operating Manual </a> </li>
+                                        rel="noopener noreferrer"> Personal Operating Manual </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/layouts-navbar-and-variables/"
-                                        target="_blank" rel="noopener noreferrer">
-                                        Planets and Moons </a> </li>
+                                        target="_blank" rel="noopener noreferrer"> Planets and Moons </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/responsive-spacegaze-navbar/"
-                                        target="_blank" rel="noopener noreferrer">
-                                        Spacegaze </a> </li>
+                                        target="_blank" rel="noopener noreferrer"> Spacegaze </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/farmers-market-fullpage/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Farmer's Market </a> </li>
+                                        rel="noopener noreferrer"> Farmer's Market </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/cannons-coffee/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Cannons Coffee </a> </li>
+                                        rel="noopener noreferrer"> Cannons Coffee </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/divs-and-forms/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Divs and Forms </a> </li>
+                                        rel="noopener noreferrer"> Divs and Forms </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/ice-cream-order-form/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Ice Cream Order Form </a> </li>
+                                        rel="noopener noreferrer"> Ice Cream Order Form </a> </li>
+
                                 <li> <a href="https://jessicacord.github.io/madlib/" target="_blank"
-                                        rel="noopener noreferrer">
-                                        Madlib </a> </li>
+                                        rel="noopener noreferrer"> Madlib </a> </li>
                             </ul>
+
                         </details>
                     </li>
 
+                    <li>
+                        <details class="dropdown">
+                            <summary> Design </summary>
+
+                            <ul>
+                                <li> <a href="https://canva.link/c5qgow6n761gpk3" target="_blank"
+                                        rel="noopener noreferrer"> My Hobby </a> </li>
+                                <li> <a href="https://canva.link/sonii8ixgrrg82g" target="_blank"
+                                        rel="noopener noreferrer"> Research a Tech Company - DocuSign </a> </li>
+                                <li> <a href="https://canva.link/jcw589ih7ru804v" target="_blank"
+                                        rel="noopener noreferrer"> Home Depot </a> </li>
+                                <li> <a href="https://canva.link/qmfefkl3200rkyu" target="_blank"
+                                        rel="noopener noreferrer"> Cannon's Coffee Home Page </a> </li>
+                                <li> <a href="https://canva.link/1uslh327k45xuru" target="_blank"
+                                        rel="noopener noreferrer"> Cannon's Coffee Latte Page </a> </li>
+                                <li> <a href="https://canva.link/oenxt405en5fzh6" target="_blank"
+                                        rel="noopener noreferrer"> My Portfolio </a> </li>
+                            </ul>
+
+                        </details>
+                    </li>
 
                     <li>
                         <details class="dropdown">
+
                             <summary> FrontEnd Mentor </summary>
+
                             <ul>
                                 <li> <a href="https://jessicacord.github.io/frontend-mentor-simple-omelette-recipe/"
                                         target="_blank" rel="noopener noreferrer"> Simple Omelette Recipe </a> </li>
@@ -190,23 +378,24 @@
                                 <li> <a href="https://jessicacord.github.io/fem-social-links-profile/" target="_blank"
                                         rel="noopener noreferrer"> Social Links Profile </a> </li>
                             </ul>
+
                         </details>
                     </li>
-
 
                     <li>
                         <details class="dropdown">
                             <summary> Extra Assignments </summary>
-                            <ul>
-                                <li> <a href=" " target="_blank" rel="noopener noreferrer"> </a> </li>
 
+                            <ul>
+                                <li> <a href="https://jessicacord.github.io/my-work/" target="_blank"
+                                        rel="noopener noreferrer"> My Portfolio </a> </li>
                             </ul>
+
                         </details>
                     </li>
 
                 </ul>
             </div>
-
         </section>
 
 
@@ -214,23 +403,28 @@
             <h2 id="links"> Contact Links </h2>
 
             <ul class="links-list">
+
                 <li> 📞 <a href="tel:+19174426276"> Phone </a> </li>
+
                 <li> 📧 <a href="mailto:jc.8161984@gmail.com"> Email </a> </li>
+
                 <li> <a href="https://us05web.zoom.us/j/6986098437?pwd=RForbkdhWldKNUdpQmdCbG9ZNGZQdz09" target="_blank"
                         rel="noopener noreferrer"> ZOOM </a> </li>
+
                 <li> 💬 <a href="https://anniecannonsinc.slack.com/team/U0C0M6G95HQ" target="_blank"
                         rel="noopener noreferrer"> Slack </a> </li>
+
                 <li> <a href="https://www.linkedin.com/in/jes-cordova/" target="_blank" rel="noopener noreferrer">
-                        LinkedIn </a>
-                </li>
+                        LinkedIn </a> </li>
+
             </ul>
         </section>
 
 
         <section class="secs">
             <h2 id="hours"> Working Hours </h2>
-            <p>Monday - Thursday </p>
-            <p>11:45 AM - 5:15 PM (EST) </p>
+            <p> Monday - Thursday </p>
+            <p> 11:45 AM - 5:15 PM (EST) </p>
         </section>
 
         <p> <a class="button" href="#top"> Back to Top </a> </p>
