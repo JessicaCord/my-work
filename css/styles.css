@@ -9,6 +9,13 @@
   --orange: #fea303;
   --royalblue: #2740da;
   --violet: #621590;
+  --MidnightNavy: #0f172a;
+  --SlateNavy: #1e293b;
+  --Teal: #2dd4bf;
+  --MutedSlate: #94a3b8;
+  --SoftWhite: #f1f5f9;
+  --DarkSlate: #334155;
+  --DeepTeal: #0f766e;
 }
 
 html {
@@ -24,8 +31,8 @@ html {
 
 body {
   font-family: "Libertinus Sans", sans-serif;
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
   margin: 0;
 }
 
@@ -33,24 +40,24 @@ body {
 /* MOBILE: 320px - 767px */
 
 h1 {
-  color: var(--hotpink);
+  color: var(--Teal);
   font-size: 3rem;
   font-style: italic;
-  text-shadow: var(--yellow) 0 -4px;
+  text-shadow: var(--DarkSlate) 0 -4px;
 }
 
 h2 {
-  color: var(--hotpink);
+  color: var(--Teal);
   font-size: 1.5rem;
 }
 
 h3 {
-  color: var(--neongreen);
+  color: var(--MutedSlate);
   font-size: 1.5rem;
 }
 
 p {
-  color: var(--white);
+  color: var(--SoftWhite);
   font-size: 1.1rem;
   line-height: 1.5;
 }
@@ -89,17 +96,17 @@ nav a {
   text-decoration: none;
   width: 100%;
   min-height: 44px;
-  color: var(--white);
+  color: var(--SoftWhite);
   font-size: 0.65rem;
-  border: 2px solid var(--hotpink);
+  border: 2px solid var(--Teal);
   border-radius: 8px;
   padding: 6px 2px;
   overflow-wrap: anywhere;
 }
 
 nav a:hover {
-  background-color: var(--violet);
-  color: var(--white);
+  background-color: var(--DeepTeal);
+  color: var(--SoftWhite);
 }
 
 .allsecs {
@@ -109,11 +116,11 @@ nav a:hover {
 .secs {
   max-width: 1000px;
   width: calc(100% - 1rem);
-  border: 3px solid var(--yellow);
+  border: 3px solid var(--DarkSlate);
   padding: 0.75rem;
   margin: 1rem auto;
   border-radius: 1.5rem;
-  background-color: var(--black);
+  background-color: var(--SlateNavy);
 }
 
 .education-grid {
@@ -139,7 +146,7 @@ nav a:hover {
 .skills-list,
 .assignments-list,
 .links-list {
-  color: var(--white);
+  color: var(--SoftWhite);
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
@@ -156,26 +163,26 @@ nav a:hover {
   flex: 0 0 calc((100% - 10px) / 2);
   min-width: 0;
   min-height: 55px;
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
   font-size: 0.875rem;
   padding: 10px;
   margin: 0;
   text-align: center;
   list-style-type: none;
   border-radius: 12px;
-  border: 2.5px solid var(--royalblue);
+  border: 2.5px solid var(--Teal);
   overflow-wrap: anywhere;
 }
 
 .secs li a {
-  color: var(--white);
+  color: var(--SoftWhite);
   text-decoration: none;
 }
 
 .secs li a:hover {
-  background-color: var(--violet);
-  color: var(--white);
+  background-color: var(--DeepTeal);
+  color: var(--SoftWhite);
 }
 
 .language-dropdown {
@@ -183,9 +190,9 @@ nav a:hover {
   width: 100%;
   min-width: 0;
   min-height: 55px;
-  background-color: var(--black);
-  color: var(--white);
-  border: 2.5px solid var(--royalblue);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
+  border: 2.5px solid var(--Teal);
   border-radius: 12px;
   font-size: 0.875rem;
 }
@@ -195,14 +202,14 @@ nav a:hover {
   font-family: inherit;
   font-size: inherit;
   line-height: 1.4;
-  color: var(--white);
+  color: var(--SoftWhite);
   text-align: center;
   padding: 15px 5px;
   overflow-wrap: anywhere;
 }
 
 .language-dropdown[open] > summary {
-  color: var(--neongreen);
+  color: var(--Teal);
 }
 
 .language-dropdown > p {
@@ -216,8 +223,8 @@ nav a:hover {
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  background-color: var(--black);
-  border: 2px solid var(--royalblue);
+  background-color: var(--MidnightNavy);
+  border: 2px solid var(--Teal);
   border-radius: 8px;
   padding: 5px;
   margin: 5px 0 0;
@@ -249,8 +256,8 @@ nav a:hover {
 }
 
 select {
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
   border: none;
   font-family: inherit;
   font-size: inherit;
@@ -265,14 +272,14 @@ select {
 }
 
 option {
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
   font-size: inherit;
 }
 
 optgroup {
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--MidnightNavy);
+  color: var(--SoftWhite);
   font-family: inherit;
   font-size: inherit;
 }
@@ -305,13 +312,13 @@ optgroup {
   font-family: inherit;
   font-size: inherit;
   line-height: 1.4;
-  color: var(--white);
+  color: var(--SoftWhite);
   padding: 5px;
   overflow-wrap: anywhere;
 }
 
 .dropdown[open] summary {
-  color: var(--neongreen);
+  color: var(--Teal);
 }
 
 .dropdown ul {
@@ -320,8 +327,8 @@ optgroup {
   left: 0;
   width: 100%;
   max-width: 100%;
-  background-color: var(--black);
-  border: 2px solid var(--royalblue);
+  background-color: var(--MidnightNavy);
+  border: 2px solid var(--Teal);
   border-radius: 8px;
   list-style-type: none;
   padding: 5px;
@@ -346,22 +353,22 @@ optgroup {
 .dropdown a {
   display: block;
   padding: 5px;
-  color: var(--white);
+  color: var(--SoftWhite);
   font-size: inherit;
   text-decoration: none;
   white-space: normal;
 }
 
 .dropdown li a:hover {
-  background-color: var(--violet);
-  color: var(--white);
+  background-color: var(--DeepTeal);
+  color: var(--SoftWhite);
   border-radius: 5px;
 }
 
 .button {
-  border: 2px solid var(--black);
-  background-color: var(--violet);
-  color: var(--white);
+  border: 2px solid var(--DarkSlate);
+  background-color: var(--Teal);
+  color: var(--MidnightNavy);
   text-decoration: none;
   border-radius: 10px;
   display: block;
@@ -372,15 +379,45 @@ optgroup {
 }
 
 .button:hover {
-  background-color: var(--neongreen);
-  color: var(--black);
+  background-color: var(--DeepTeal);
+  color: var(--SoftWhite);
 }
 
 a:focus-visible,
 select:focus-visible,
 summary:focus-visible {
-  outline: 2px solid var(--neongreen);
+  outline: 2px solid var(--Teal);
   outline-offset: 3px;
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.welcome-image {
+  width: 200px;
+  max-width: 100%;
+  height: auto;
+  border: 2.5px solid var(--Teal);
+  border-radius: 12px;
+}
+
+.welcome-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-image {
+  display: block;
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  border: 2.5px solid var(--Teal);
+  border-radius: 12px;
+  margin: 1rem auto;
 }
 
 footer p {
@@ -391,7 +428,7 @@ footer p {
 
 hr {
   border: 0;
-  border-top: 3px solid var(--yellow);
+  border-top: 3px solid var(--DarkSlate);
   margin-bottom: 2rem;
 }
 
@@ -455,6 +492,19 @@ hr {
   .language-dropdown .skills-list {
     max-height: 400px;
   }
+
+  .welcome-content {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .welcome-image {
+    width: 220px;
+  }
+
+ .footer-image {
+  width: 350px;
+}
 }
 
 /* ________________________________________ */
@@ -516,4 +566,12 @@ hr {
   footer p {
     font-size: 1rem;
   }
+
+  .welcome-image {
+    width: 250px;
+  }
+
+  .footer-image {
+  width: 450px;
+}
 }
