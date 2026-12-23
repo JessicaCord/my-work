@@ -502,9 +502,9 @@ hr {
     width: 220px;
   }
 
- .footer-image {
-  width: 350px;
-}
+  .footer-image {
+    width: 350px;
+  }
 }
 
 /* ________________________________________ */
@@ -572,6 +572,6 @@ hr {
   }
 
   .footer-image {
-  width: 450px;
-}
+    width: 450px;
+  }
 }
