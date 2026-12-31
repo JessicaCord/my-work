@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,17 +10,16 @@
     <script src="js/custom.js" defer></script>
 </head>
 
+
 <body>
 
-    <button class="toggle"> Toggle Day/Night </button>
+    <button type="button" class="toggle"> Toggle Day/Night </button>
 
     <header id="top">
-        <nav>
-            <div class="intro">
-                <h1> Jessica Cordova </h1>
-                <h3> Student / Code Developer </h3>
-            </div>
-        </nav>
+        <div class="intro">
+            <h1>Jessica Cordova</h1>
+            <h3>Student / Code Developer</h3>
+        </div>
     </header>
 
     <nav>
@@ -48,6 +48,7 @@
                 </div>
             </div>
         </section>
+
 
         <section class="secs">
             <h2 id="education"> Education </h2>
@@ -109,7 +110,8 @@
                         <summary> Courses </summary>
                         <ul class="skills-list">
                             <li>
-                                <select id="tcf" name="education">
+                                <!-- <select id="tcf" name="education"> -->
+                                <select id="tcf" name="education" aria-label="Tech Career Foundations">
                                     <option value=""> Tech Career Foundations </option>
                                     <option value="introAC"> Intro to AC </option>
                                     <option value="strategies"> TCF Success Strategies </option>
@@ -121,7 +123,8 @@
                             </li>
 
                             <li>
-                                <select id="itp" name="education">
+                                <!-- <select id="itp" name="education"> -->
+                                <select id="itp" name="education" aria-label="Intro to Programming">
                                     <option value=""> Intro to Programming </option>
                                     <option value="html"> HTML </option>
                                     <option value="css"> CSS </option>
@@ -131,7 +134,8 @@
                             </li>
 
                             <li>
-                                <select id="afs" name="education">
+                                <!-- <select id="afs" name="education"> -->
+                                <select id="afs" name="education" aria-label="Advanced Full Stack Development">
                                     <option value=""> Advanced Full Stack Development </option>
                                     <option value="ajs"> Advanced JavaScript </option>
                                     <option value="react"> React Framework </option>
@@ -143,7 +147,8 @@
                             </li>
 
                             <li>
-                                <select id="aie" name="education">
+                                <!-- <select id="aie" name="education"> -->
+                                <select id="aie" name="education" aria-label="AI Engineering">
                                     <option value=""> AI Engineering </option>
                                     <option value="llm"> Learn how LLMs work </option>
                                     <option value="agents"> Building and working with agents </option>
@@ -246,7 +251,8 @@
                         <ul class="skills-list">
 
                             <li>
-                                <select id="HTML5" name="languages">
+                                <!-- <select id="HTML5" name="languages"> -->
+                                <select id="HTML5" name="languages" aria-label="HTML">
                                     <option value=""> HTML </option>
                                     <option value="whatIsHtml"> What is HTML? </option>
 
@@ -264,7 +270,8 @@
                             </li>
 
                             <li>
-                                <select id="CSS3" name="languages">
+                                <!-- <select id="CSS3" name="languages"> -->
+                                <select id="CSS3" name="languages" aria-label="CSS">
                                     <option value=""> CSS </option>
                                     <option value="introToCSS"> Intro </option>
                                     <option value="cssSelectors"> Selectors </option>
@@ -292,7 +299,8 @@
                             </li>
 
                             <li>
-                                <select id="js" name="languages">
+                                <!-- <select id="js" name="languages"> -->
+                                <select id="js" name="languages" aria-label="JavaScript">
                                     <option value=""> JavaScript </option>
                                     <option value="introToJS"> Intro </option>
                                     <option value="staticDynamicContent"> Static + Dynamic Content </option>
@@ -348,14 +356,15 @@
                                     target="_blank" rel="noopener noreferrer"> Notion </a> </li>
                             <li> Slack </li>
                             <li>
-                                <select id="googleWorkspace" name="platforms">
-                                    <option value=""> Google Workspace </option>
+                                <!-- <select id="googleWorkspace" name="platforms"> -->
+                                <select id="googleWorkspace" name="platforms" aria-label="Google Workspace">
+                                    <option value=""> Workspace </option>
                                     <option value="gmail"> Gmail </option>
-                                    <option value="calendar"> Google Calendar </option>
-                                    <option value="docs"> Google Docs </option>
-                                    <option value="drive"> Google Drive </option>
-                                    <option value="sheets"> Google Sheets </option>
-                                    <option value="contacts"> Google Contacts </option>
+                                    <option value="calendar"> Calendar </option>
+                                    <option value="docs"> Docs </option>
+                                    <option value="drive"> Drive </option>
+                                    <option value="sheets"> Sheets </option>
+                                    <option value="contacts"> Contacts </option>
                                 </select>
                             </li>
                         </ul>

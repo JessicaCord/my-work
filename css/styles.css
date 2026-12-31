@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap");
 
 :root {
+  /* General colors */
   --white: #ffffff;
   --black: #000000;
   --yellow: #f9f940;
@@ -9,6 +10,7 @@
   --orange: #fea303;
   --royalblue: #2740da;
   --violet: #621590;
+  /* Original Night mode colors
   --MidnightNavy: #0f172a;
   --SlateNavy: #1e293b;
   --Teal: #2dd4bf;
@@ -16,6 +18,15 @@
   --SoftWhite: #f1f5f9;
   --DarkSlate: #334155;
   --DeepTeal: #0f766e;
+  */
+  /* Day mode colors */
+  --MidnightNavy: #f1f5f9;
+  --SlateNavy: #ffffff;
+  --Teal: #0f766e;
+  --MutedSlate: #475569;
+  --SoftWhite: #0f172a;
+  --DarkSlate: #cbd5e1;
+  --DeepTeal: #ccfbf1;
 }
 
 html {
@@ -34,6 +45,7 @@ body {
   background-color: var(--MidnightNavy);
   color: var(--SoftWhite);
   margin: 0;
+  color-scheme: light;
 }
 
 /* ________________________________________ */
@@ -236,7 +248,7 @@ nav a:hover {
   max-height: 350px;
   overflow-y: auto;
   overflow-x: hidden;
-  color-scheme: dark;
+  color-scheme: inherit;
 }
 
 .language-dropdown:not([open]) > .skills-list {
@@ -268,7 +280,7 @@ select {
   padding: 5px;
   cursor: pointer;
   text-align: center;
-  color-scheme: dark;
+  color-scheme: inherit;
 }
 
 option {
@@ -337,7 +349,7 @@ optgroup {
   max-height: 350px;
   overflow-y: auto;
   overflow-x: hidden;
-  color-scheme: dark;
+  color-scheme: inherit;
 }
 
 .dropdown li {
@@ -385,7 +397,8 @@ optgroup {
 
 a:focus-visible,
 select:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--Teal);
   outline-offset: 3px;
 }
@@ -577,15 +590,30 @@ hr {
 }
 
 .toggle {
-  font-size: 8px;
-  padding: 6px;
-  margin: 6px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  padding: 10px 14px;
+  margin: 10px;
+  min-height: 44px;
   border-radius: 20px;
-  border: 2px solid black;
-  background-color: white;
+  border: 2px solid var(--Teal);
+  background-color: var(--SlateNavy);
+  color: var(--SoftWhite);
+  cursor: pointer;
+}
+
+.toggle:hover {
+  background-color: var(--DeepTeal);
+  color: var(--SoftWhite);
 }
 
 .dark-mode {
-  background-color: black;
-  color: white;
+  --MidnightNavy: #0f172a;
+  --SlateNavy: #1e293b;
+  --Teal: #2dd4bf;
+  --MutedSlate: #94a3b8;
+  --SoftWhite: #f1f5f9;
+  --DarkSlate: #334155;
+  --DeepTeal: #0f766e;
+  color-scheme: dark;
 }
